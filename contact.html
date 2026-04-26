@@ -1,0 +1,145 @@
+     
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="container header-content">
+      <div class="logo">
+        <h1> Contact & Accompagnement </h1>
+        <p>Besoin d'aide et d'accompagnement ? </p>
+      </div>
+
+      <button class="menu-btn" id="menuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav>
+        <ul id="menu">
+          <li><a href="Accueil.html">Accueil</a></li>
+          <li><a href="Fitness.html">Fitness</a></li>
+          <li><a href="Nutrition.html">Nutrition</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class=" banniere-page contact">
+    <div class="container">
+      <h2>Tu souhaites aller plus loin ?</h2>
+        <p> 
+          Nous sommes là pour vous aider à atteindre tes objectifs.
+          Decouvrons nos services et bénéficie d'un accompagnement personnalisé.
+        </p>
+      </div>
+    
+    </section>
+       <div class="container"> 
+        <div class="grid-3">
+         <div class="card">
+           <i class="fas fa-user"></i>
+
+          <h3>Coaching</h3>
+          <p>
+            Un accompagnement adapté à ton niveau avec des conseils personnalisés
+            pour atteindre tes objectifs.
+          </p>
+        </div>
+
+        <div class="card">
+           <i class="fas fa-dumbbell"></i>
+          <h3>Programme</h3>
+          <p>
+            Des plans d’entraînement simples et efficaces
+            à suivre chez toi ou en salle pour progresser rapidement.
+          </p>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-envelope"></i>
+          <h3>Contact</h3>
+          <p>Contacte-nous pour toute question ou demande d’information.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="direction">
+    <div class="container">
+
+      <div class="direction-content">
+        <div>
+          <img src="photo/Coach.dodo.jpeg"width="500" alt="Photo de Renando Michel" title="Renando">
+        </div>
+
+        <div class="direction-text">
+          <h3>Ton Coach Fitness & Nutrition</h3>
+          <h4>Michel Renando</h4>
+          <p> 
+            Coach sportif et conseiller en nutrition, j’accompagne les personnes souhaitant 
+            améliorer leur forme physique et leur alimentation.
+            
+            Mon objectif est de t'aider à progresser et atteindre tes objectifs grâce à
+            des méthodes simples et efficaces, adaptées à ton niveau.
+
+            À travers ce site, je partage des exercices et des conseils
+            pour adopter un mode de vie sain et équilibré.
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+  </section> 
+  
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Contacte-moi</h2>
+        <p>Remplis le formulaire pour être accompagné</p>
+      </div>
+
+      <form action="https://formspree.io/f/meevdzzy" method="POST">
+
+
+        <label>Nom</label>
+        <input type="text" name="name" placeholder="Ton nom" required>
+
+        <label>Email</label>
+        <input type="email" email="email" placeholder="Ton email" required>
+
+        <label>Objectif</label>
+        <select name="objectif">
+          <option>Perte de poids</option>
+          <option>Prise de masse</option>
+          <option>Remise en forme</option>
+        </select>
+
+        <label>Message</label>
+        <textarea name="message" placeholder="Explique ton objectif..." rows="5"></textarea>
+
+        <button type="submit">Envoyer</button>
+
+      </form>
+
+    </div>
+  </section> 
+
+  <footer>
+  <p>&copy; 2026 Fittness & Nutrition - Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
+
